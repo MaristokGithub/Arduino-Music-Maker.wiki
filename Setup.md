@@ -13,3 +13,6 @@ For the hardware, you will need some stuff.
 I will try to add support for the speaker, possibly in another application.
 Please remember to have your items beforehand.
 [To Wiki](https://github.com/MaristokGithub/Arduino-Music-Maker/wiki)
+## Software
+To download, click on "Code" then "Download ZIP"
+Then, extract the ZIP file, and use the installer.
